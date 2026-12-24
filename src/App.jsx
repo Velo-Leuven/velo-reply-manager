@@ -378,10 +378,8 @@ const [expandedCategory, setExpandedCategory] = useState(null);
   return (
   <div
   className="min-h-screen text-slate-800 bg-cover bg-center bg-no-repeat"
-  style={{
-    backgroundImage:
-      "url('/images/bg.jpg')",
-  }}
+ 
+   style={{ backgroundImage: `url("${import.meta.env.BASE_URL}/images/bg.jpg")` }}
 >
       <header className="bg-slate-300 border-b">
         <div className="max-w-7xl mx-auto px-5 md:px-8 py-5 flex items-center justify-between">
